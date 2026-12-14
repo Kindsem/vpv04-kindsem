@@ -27,3 +27,13 @@ body {
 .homework__text {
   margin: 0;
 }
+
+.homework__section {
+  margin-top: 1.5rem;
+}
+
+.homework__subtitle {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
